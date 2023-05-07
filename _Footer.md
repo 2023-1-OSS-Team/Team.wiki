@@ -1,46 +1,19 @@
-![Neutral Bible Study Session Facebook Post](https://user-images.githubusercontent.com/114277398/236686984-c1858eb4-9cf3-4fe0-be5c-a08316dfae3f.png)
+우리는 성경에 대한 나의 묵상을 기록하고 싶었습니다. 그러나 항상 성경에는 메모할 공간이 부족했고, 메모장에 성경구절을 모두 적는 것은 꽤나 귀찮은 일이었습니다. 그래서 저희는 성경과 일기장을 통합하였습니다. 
 
-말씀 안에 일기, 일기 속의 말씀
-상상해보셨나요?
+저희 말씀 일기가 제공하는 기능을 소개하겠습니다. 
 
-스쳐가는 말씀 묵상들을 기록해보세요.
+## 일기작성
 
+## 일기 불러오기
 
+## 일기 수정하기
 
-### 0.목차
+## 일기 삭제하기
 
-1. 서비스
+## 일기작성
 
-[서비스 상세](https://github.com/pje1740/cart_savior/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
+## 일기 불러오기
 
-[사용 가이드](https://github.com/pje1740/cart_savior/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
+## 일기 수정하기
 
-[기술 상세](https://github.com/pje1740/cart_savior/wiki/%EA%B8%B0%EC%88%A0-%EC%83%81%EC%84%B8)
-
-2. 디자인
-
-[BI](https://github.com/pje1740/cart_savior/wiki/BI)
-
-[UI/UX](https://github.com/pje1740/cart_savior/wiki/UI-UX)
-
-[리소스](https://github.com/pje1740/cart_savior/wiki/%EB%A6%AC%EC%86%8C%EC%8A%A4)
-
-3. 협업
-
-[개발일지](https://github.com/pje1740/cart_savior/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-
-[협업 컨벤션](https://github.com/pje1740/cart_savior/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
-[프로젝트 참여자](https://github.com/pje1740/cart_savior/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
-
-4. [회고](https://github.com/pje1740/cart_savior/wiki/%ED%9A%8C%EA%B3%A0)
-
-Who Are We
-
-박소현 (sohpark)
-
-임지영 (jilim)
-
-정다현 (dachung)
-
-Ainize 로 배포 링크 
+## 일기 삭제하기
