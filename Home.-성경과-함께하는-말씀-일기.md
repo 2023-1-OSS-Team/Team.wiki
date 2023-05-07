@@ -15,7 +15,7 @@
 
 ### 1. 서비스
 
-- 제공 서비스
+- [제공 서비스](https://github.com/2023-1-OSS-Team/Team/wiki/%EC%A0%9C%EA%B3%B5-%EC%84%9C%EB%B9%84%EC%8A%A4)
 
 - 사용 가이드
 
