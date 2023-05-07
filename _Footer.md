@@ -1,1 +1,0 @@
-https://piratediffusion1.s3.amazonaws.com/renders2/XYZmld/00004-tls-pro-tls1.jpg
