@@ -8,8 +8,9 @@
 하나님과의 동행! 말씀 한 구절과 함께 시작해보세요!
 
 
-# 목차
-0. [Home](https://github.com/pje1740/cart_savior/wiki)
+## 목차
+
+    0. [Home](https://github.com/pje1740/cart_savior/wiki)
 
 
 1. 서비스
