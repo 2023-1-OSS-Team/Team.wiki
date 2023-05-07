@@ -10,7 +10,7 @@
 
 ## 목차
 
-    0. [Home](https://github.com/pje1740/cart_savior/wiki)
+    0. ![Home](https://github.com/pje1740/cart_savior/wiki)
 
 
 1. 서비스
