@@ -25,7 +25,7 @@
 
 - [개발 일지](https://github.com/2023-1-OSS-Team/Team/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 
-- 협업 규약
+- [협업 규약](https://github.com/2023-1-OSS-Team/Team/wiki/%ED%98%91%EC%97%85-%EA%B7%9C%EC%95%BD)
 
 - 역할 분배
 
