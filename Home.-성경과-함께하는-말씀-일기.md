@@ -2,7 +2,7 @@
 ![Neutral Bible Study Session Facebook Post](https://user-images.githubusercontent.com/114277398/236687882-7b89c83d-923a-498a-b3fa-26921572c1de.png)
 
 
-목차
+# 목차
 0. [Home](https://github.com/pje1740/cart_savior/wiki)
 
 
