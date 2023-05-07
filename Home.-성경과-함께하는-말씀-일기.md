@@ -1,4 +1,11 @@
 
+힘든 일상에 지쳐 성경 말씀을 묵상하기 힘든 당신을 위해 준비했습니다! 
+
+매일 아침 말씀 한 구절을 추천받고, 매일 저녁 말씀 일기 한 구절 작성하기!
+
+하나님과의 동행! 말씀 한 구절과 함께 시작해보세요!
+
+
 ![Neutral Bible Study Session Facebook Post](https://user-images.githubusercontent.com/114277398/236687882-7b89c83d-923a-498a-b3fa-26921572c1de.png)
 
 
