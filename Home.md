@@ -27,7 +27,7 @@
 
 - [협업 규약](https://github.com/2023-1-OSS-Team/Team/wiki/%ED%98%91%EC%97%85-%EA%B7%9C%EC%95%BD)
 
-- 역할 분배
+- [역할 분배](https://github.com/2023-1-OSS-Team/Team/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%B0%B0)
 
 ### 3. 후기
 
