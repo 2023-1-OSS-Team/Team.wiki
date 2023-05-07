@@ -10,16 +10,16 @@
 
 ## 목차
 
-0. [Home](https://github.com/pje1740/cart_savior/wiki)
+### 0. [Home](https://github.com/pje1740/cart_savior/wiki)
 
 
-1. 서비스
+### 1. 서비스
 
-- [서비스 상세]
+- [제공 서비스]
 
 - [사용 가이드]
 
-- [기술 상세]
+- [사용 기술]
 
 2. 디자인
 
