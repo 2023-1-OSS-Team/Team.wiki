@@ -10,7 +10,7 @@
 
 ## 목차
 
-### 0. [Home](https://github.com/2023-1-OSS-Team/Team/wiki)
+### 0. [Home](https://github.com/2023-1-OSS-Team/Team/wiki/Home.-%EC%84%B1%EA%B2%BD%EA%B3%BC-%ED%95%A8%EA%BB%98%ED%95%98%EB%8A%94-%EB%A7%90%EC%94%80-%EC%9D%BC%EA%B8%B0)
 
 
 ### 1. 서비스
