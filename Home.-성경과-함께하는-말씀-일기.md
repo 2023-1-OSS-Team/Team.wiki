@@ -19,7 +19,7 @@
 
 - 사용 가이드
 
-- 사용 기술
+- [사용 기술](https://github.com/2023-1-OSS-Team/Team/wiki/%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)
 
 ### 2. 협업
 
