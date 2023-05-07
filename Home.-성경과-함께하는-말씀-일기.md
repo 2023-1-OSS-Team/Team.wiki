@@ -23,7 +23,7 @@
 
 ### 2. 협업
 
-- [개발 일지](https://github.com/2023-1-OSS-Team/Team/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%8)
+- [개발 일지](https://github.com/2023-1-OSS-Team/Team/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 
 - 협업 규약
 
