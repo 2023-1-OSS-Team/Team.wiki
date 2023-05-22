@@ -33,7 +33,7 @@
 
 - [함수 설명](https://github.com/2023-1-OSS-Team/Team/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
 
-- [실행 결과]
+- [실행 결과](https://github.com/2023-1-OSS-Team/Team/wiki/%EC%8B%A4%ED%96%89-%EA%B2%B0%EA%B3%BC)
 
 
 ### 4. 후기
