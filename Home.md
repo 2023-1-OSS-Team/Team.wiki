@@ -40,4 +40,4 @@
 
 - [김호경](https://github.com/2023-1-OSS-Team/Team/wiki/%EA%B9%80%ED%98%B8%EA%B2%BD)
 
-- [양세혁]
+- [양세혁](https://github.com/2023-1-OSS-Team/Team/wiki/%EC%96%91%EC%84%B8%ED%98%81)
