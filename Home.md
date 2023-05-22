@@ -38,6 +38,6 @@
 
 ### 4. 후기
 
-- [김호경]
+- [김호경](https://github.com/2023-1-OSS-Team/Team/wiki/%EA%B9%80%ED%98%B8%EA%B2%BD)
 
 - [양세혁]
