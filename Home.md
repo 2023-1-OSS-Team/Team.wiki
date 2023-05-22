@@ -31,7 +31,7 @@
 
 ### 3. 함수
 
-- [코드 설명]
+- [함수 설명](https://github.com/2023-1-OSS-Team/Team/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
 
 - [실행 결과]
 
